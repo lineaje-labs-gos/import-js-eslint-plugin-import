@@ -1,6 +1,6 @@
 {
   "name": "eslint-plugin-import",
-  "version": "2.32.0",
+  "version": "2.32.0-lineaje-01",
   "description": "Import with sanity.",
   "engines": {
     "node": ">=4"
@@ -41,11 +41,11 @@
     "prepublishOnly": "safe-publish-latest && npm run build",
     "prepublish": "not-in-publish || npm run prepublishOnly",
     "preupdate:eslint-docs": "npm run build",
-    "update:eslint-docs": "eslint-doc-generator --rule-doc-title-format prefix-name --rule-doc-section-options false --rule-list-split meta.docs.category --ignore-config stage-0 --config-emoji recommended,☑️"
+    "update:eslint-docs": "eslint-doc-generator --rule-doc-title-format prefix-name --rule-doc-section-options false --rule-list-split meta.docs.category --ignore-config stage-0 --config-emoji recommended,\u2611\ufe0f"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/import-js/eslint-plugin-import"
+    "url": "https://github.com/lineaje-labs-gos/import-js-eslint-plugin-import"
   },
   "keywords": [
     "eslint",
@@ -59,6 +59,12 @@
   ],
   "author": "Ben Mosher <me@benmosher.com>",
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "bugs": {
     "url": "https://github.com/import-js/eslint-plugin-import/issues"
   },
